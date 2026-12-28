@@ -9,7 +9,7 @@ const SECRET_KEY = 'secret_key';
 
 // 미들웨어 설정
 app.use(cors({
-    origin: 'front-end:80',
+    origin: 'https://web-front-end-my6qh2zb917771d0.sel3.cloudtype.app',
     credentials: true,
 })); // React 개발 서버 허용
 app.use(express.json()); // JSON 요청 본문 파싱
