@@ -9,7 +9,7 @@ const SECRET_KEY = 'secret_key';
 
 // 미들웨어 설정
 app.use(cors({
-    origin: 'http://localhost:3000',
+    origin: 'front-end:80',
     credentials: true,
 })); // React 개발 서버 허용
 app.use(express.json()); // JSON 요청 본문 파싱
